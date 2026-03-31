@@ -1,0 +1,6 @@
+logs/
+output/
+*.evtx
+*.xml
+*.zip
+*.xlsx
